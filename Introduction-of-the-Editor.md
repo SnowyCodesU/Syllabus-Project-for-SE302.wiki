@@ -11,7 +11,9 @@ Syllabus editor provides some main parts which you will be offered when you run 
 * **Edit a Syllabus:** In editing page, you will be able to work on both a previously created syllabus form or an imported form to change its content and export the form in a file format.
 ### Read Syllabus Editor Manual
 ### Download Syllabus Editor
+Last Release of the editor: 
 ### Problems and Bugs
+In case you encounter any problems and bugs while you are running the program, please report it in below link. 
 [Report Issues Here](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/issues)
 
 
