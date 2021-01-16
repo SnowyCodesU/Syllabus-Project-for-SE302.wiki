@@ -11,12 +11,14 @@ Syllabus editor provides some main parts which you will be offered when you run 
 * **Edit a Syllabus:** In editing page, you will be able to work on both a previously created syllabus form or an imported form to change its content and export the form in a file format.
 ### Syllabus Editor User Manual
 It is suggested that you read our user manual for detailed information of our program.
-[Read Here](.) 
+* [English Version](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/blob/Documents/user_manual_en.pdf)
+* [Turkish Version](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/blob/Documents/user_manual_tr.pdf)
 ### Download Syllabus Editor
-Last Release of the editor: [Link](.)
+Last Release of the editor: 
+* [Download Link](.)
 ### Problems and Bugs
-In case you encounter any problems and bugs while you are running the program, please report it in below link. 
-[Report Issues Here](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/issues)
+In case you encounter any problems and bugs while you are running the program, please report it in link below.
+* [Report Issues Here](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/issues)
 
 
 
