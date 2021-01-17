@@ -15,7 +15,7 @@ It is suggested that you read our user manual for detailed information of our pr
 * [Turkish Version](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/blob/Documents/user_manual_tr.pdf)
 ### Download Syllabus Editor
 Last Release of the editor: 
-* [Download Link](.)
+* [Download Editor Here](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/blob/Installer/Installer/Debug/Installer.msi)
 ### Problems and Bugs
 In case you encounter any problems and bugs while you are running the program, please report it in link below.
 * [Report Issues Here](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/issues)
